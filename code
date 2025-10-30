@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salem Witchcraft FBI File</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+  }
+  .header {
+    text-align: center;
+    background-color: #222;
+    color: #fff;
+    padding: 15px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  .section {
+    border: 2px solid #222;
+    background-color: #fff;
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 10px;
+  }
+  .section.red { border-color: #c0392b; }
+  .section.blue { border-color: #2980b9; }
+  .section.green { border-color: #27ae60; }
+  h2 {
+    margin-top: 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+  th, td {
+    border: 1px solid #222;
+    padding: 8px;
+    text-align: left;
+  }
+  th {
+    background-color: #ddd;
+  }
+  .image-placeholder {
+    width: 150px;
+    height: 150px;
+    background-color: #bbb;
+    display: inline-block;
+    margin-right: 15px;
+    float: left;
+    border-radius: 10px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+CONFIDENTIAL – Salem Witchcraft Investigation (Act One Only)
+</div>
+
+<div class="section red">
+  <div class="image-placeholder"></div>
+  <h2>Primary Suspect: Reverend John Hale</h2>
+  <p><strong>Suspect Description:</strong> Minister from Beverly, Massachusetts; expert on witchcraft. Scholarly, confident, deeply religious. Called to Salem to investigate Betty Parris’s illness.</p>
+  <p><strong>Personality Traits:</strong> Intelligent, analytical, devout, serious, overly trusting of the girls.</p>
+  <p><strong>Suspected Crime / Motive:</strong> Institutionalizing fear, legitimizing witchcraft claims, indirectly empowering others to accuse.</p>
+  <p><strong>Associates / Influence:</strong> Allies: Reverend Parris, girls, townspeople. Skeptics: John Proctor, Giles Corey. Influenced Party: Thomas Putnam.</p>
+  
+  <table>
+    <tr>
+      <th>Quote</th>
+      <th>Analysis</th>
+    </tr>
+    <tr>
+      <td>"They must be; they are weighted with authority."</td>
+      <td>Books and presence legitimize rumors.</td>
+    </tr>
+    <tr>
+      <td>"The Devil is precise; the marks of his presence are definite as stone."</td>
+      <td>Confirms witchcraft is real; increases fear.</td>
+    </tr>
+    <tr>
+      <td>"You are God’s instrument put in our hands to discover the Devil’s agents among us."</td>
+      <td>Pressures Tituba into confessing, starting accusations.</td>
+    </tr>
+    <tr>
+      <td>"Glory to God! It is broken, they are free!"</td>
+      <td>Celebrates confessions, unintentionally empowering Putnam.</td>
+    </tr>
+  </table>
+</div>
+
+<div class="section blue">
+  <h2>Accomplice / Influenced Party: Thomas Putnam</h2>
+  <p><strong>Suspect Description:</strong> Wealthy landowner, bitter over losing children. Exploits witchcraft panic for personal grievances.</p>
+  <p><strong>Personality Traits:</strong> Opportunistic, ambitious, influenced by authority, motivated by personal gain.</p>
+  <p><strong>Suspected Crime / Motive:</strong> Exploits Hale’s confirmation to accuse neighbors and settle scores.</p>
+  
+  <table>
+    <tr>
+      <th>Quote</th>
+      <th>Analysis</th>
+    </tr>
+    <tr>
+      <td>"This woman murdered my babies!"</td>
+      <td>Shows personal motive for accusing Goody Osburn.</td>
+    </tr>
+    <tr>
+      <td>Acts immediately after Tituba’s confession</td>
+      <td>Uses Hale’s authority as proof to justify accusations.</td>
+    </tr>
+  </table>
+</div>
+
+<div class="section green">
+  <h2>Final Verdict (Act One Only)</h2>
+  <p><strong>Reverend Hale:</strong> Guilty of institutionalizing fear and enabling false accusations.</p>
+  <p><strong>Thomas Putnam:</strong> Guilty of exploiting Hale’s influence for personal motives, accelerating Salem’s descent into hysteria.</p>
+</div>
+
+</body>
+</html>
